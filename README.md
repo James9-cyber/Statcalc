@@ -1,0 +1,2 @@
+# Statcalc
+Simple Project
